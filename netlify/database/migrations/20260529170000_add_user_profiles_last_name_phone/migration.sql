@@ -1,0 +1,2 @@
+ALTER TABLE "user_profiles" ADD COLUMN "last_name" text;--> statement-breakpoint
+ALTER TABLE "user_profiles" ADD COLUMN "phone" text;
